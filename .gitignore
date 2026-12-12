@@ -1,0 +1,9 @@
+.venv/
+pycache/
+.pyc
+.env
+.env.
+*.raw
+*.dmp
+*.mem
+data/
